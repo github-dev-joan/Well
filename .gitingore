@@ -1,0 +1,12 @@
+# Generated data
+ensemble_runs/
+single_runs/
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE / env
+.idea/
+.venv/
